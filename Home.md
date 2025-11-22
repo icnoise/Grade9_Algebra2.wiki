@@ -1,5 +1,5 @@
 Welcome to the Grade9_Algebra2 wiki!
 
 ### Factoring Practice Problems
-> Answer sheet
-
+* [[Medium level - Practice questions. 1]]
+>> [[Medium level - Practice questions. 1: Answers]]
